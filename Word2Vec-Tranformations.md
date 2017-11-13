@@ -1,0 +1,1 @@
+If I create word embeddings from the reddit data, how do those embeddings change over time?
