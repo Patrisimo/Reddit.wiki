@@ -14,5 +14,21 @@ Indeed, they are! While the eigenvalues for (X,Y,Z) to (X,Y,Z) all look similar,
 
 So why are they so different? Well, E might actually be doing a better job estimating the transformation W→U than A does for X→Y. Indeed, A has MSE 0.827, while E has MSE 0.422. It's worth noting that all of the vectors in X, Y, etc. are unit length, so the zero map would have MSE 1. In some sense, the embeddings on batch 0 seem to just be terrible. Indeed, all of X→Y, X→Z, and Y→X, have MSE about 0.8.
 
+## Changing Word2Vecs
 
+Alright, to make sure this isn't because of a stupid mistake on my end, I'm switching from the [basic word2vec from tensorflow](https://github.com/tensorflow/tensorflow/blob/r1.4/tensorflow/examples/tutorials/word2vec/word2vec_basic.py) to gensim's. This also means that our embeddings are into R^100^, rather than R^128^. More impactfully, I'm going to restrict the vocabulary to only words that occur at least 10 times; which drops it down to about 9k, which when intersected between the two batches, gives 7,792 words.
+
+# Table break!
+Reminder: we have three embeddings of batch 0: X, Y, Z; and three embeddings of batch 1: U, V, W. 
+
+First, let's look at MSE of the maps from one embedding to another:
+
+|X|Y|Z|U|V|W|
+|---|---|--- |--- |--- |--- |
+X| | | | | | |
+Y|| | | | | |
+Z|| | | | | |
+U|| | | | | |
+V|| | | | | |
+W|| | | | | |
  
