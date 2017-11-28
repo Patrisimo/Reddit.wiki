@@ -33,6 +33,7 @@ First, let's look at MSE of the maps from one embedding to another:
 |W|1.089|1.085 |1.088 | 0.375|0.379 |-|
  
 Ok, this is weird, but after a break I come back and produce the table again, and now I get the following:
+
 ||X|Y|Z|U|V|W|
 |---|---|---|--- |--- |--- |--- |
 |X|-|0.538|0.548|0.918|0.917 |0.916 |
@@ -43,6 +44,7 @@ Ok, this is weird, but after a break I come back and produce the table again, an
 |W|0.922|0.919 |0.920 | 0.544|0.546 |-|
 
 Anyway, now what happens if we force that the maps have to be orthogonal?
+
 ||X|Y|Z|U|V|W|
 |---|---|---|--- |--- |--- |--- |
 |X|-  |17.092 |0.606  |10.246 |5.148  |4.623  |
