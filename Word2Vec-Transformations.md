@@ -81,3 +81,7 @@ Alternatively, I have a heatmap image of the MSE matrix for the first ten days, 
 
 * Actually train word2vec on sentences, not on the entire comments
 * Increase batch size (50k to 150k)
+
+# Training on Sentences
+
+Didn't help.
