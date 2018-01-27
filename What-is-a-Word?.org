@@ -11,4 +11,14 @@ This question mostly lies in Syntax, I would think. In essence, we're asking whe
 
 This is the 20News reddit data from the Topics page: 1 million reddit comments from March 2017. These should mostly be in English, given the subreddits represented, however I'm going to clean a little more by filtering all '[removed]' and zero-length posts, which appears to affect the 20 subreddits fairly evenly, and lowers the total number of messages to just over 950,000. 
 
-## 
+## Word Lengths
+
+On average, a comment contains 26 words, while a sentence contains about 10 words. Now, looking directly at ice cream, we see
+
+|word|frequency|mean|median|mode|std.dev|
+|---|---|---|---|---|
+|ice|1413|18.81|15.0|9 (67)|16.57|
+|cream|520|17.41|13.5|7 (31)|16.44|
+|ice cream|300|19.06|14.0|7 (17)|19.20|
+
+This is not really conclusive at all, just looking at it like this. The difference in stats between /ice/ and /cream/ is greater than from /ice cream/ to either of them.
