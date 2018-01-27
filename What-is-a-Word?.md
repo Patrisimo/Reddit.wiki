@@ -9,4 +9,6 @@ This question mostly lies in Syntax, I would think. In essence, we're asking whe
 
 ## The data
 
-This is the 20News reddit data from the Topics page: 1 million reddit comments from March 2017. These should mostly b
+This is the 20News reddit data from the Topics page: 1 million reddit comments from March 2017. These should mostly be in English, given the subreddits represented, however I'm going to clean a little more by filtering all '[removed]' and zero-length posts, which appears to affect the 20 subreddits fairly evenly, and lowers the total number of messages to just over 950,000. 
+
+## 
