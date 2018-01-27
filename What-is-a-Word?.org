@@ -21,4 +21,4 @@ On average, a comment contains 26 words, while a sentence contains about 10 word
 |cream|520|17.41|13.5|7 (31)|16.44|
 |ice cream|300|19.06|14.0|7 (17)|19.20|
 
-This is not really conclusive at all, just looking at it like this. The difference in stats between /ice/ and /cream/ is greater than from /ice cream/ to either of them.
+This is not really conclusive at all, just looking at it like this. The difference in stats between /ice/ and /cream/ is greater than from /ice cream/ to either of them. Additionally, /ice cream/ comprises more than half of the occurrences of /cream/, so these aren't independent things to be comparing. Instead, we need a baseline for how many words would be expected in a sentence containing /ice cream/. The general average is too broad, instead we need to choose words that occur in similar contexts.
