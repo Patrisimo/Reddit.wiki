@@ -35,4 +35,13 @@ Let's go with a couple different datasets.
 20. gifs
 
 ## Synonyms
-This is maybe the best place to start, since it produces output that is easiest to interpret. 
+This is maybe the best place to start, since it produces output that is easiest to interpret. This will be based on a 100-topic topic model. First, the gensim model .get_topics() function returns the probability distribution of words across each topic, that is the sum across words is 1. We might ask ourselves what happens if we sum across topics, which results in more or less a usage list:
+
+|the|3.055|
+|and|1.156|
+|for|0.784|
+|this|0.755|
+|that|0.601|
+
+Actually you know what, I'm just going to switch to having these posts as latex docs in their respective folders
+
