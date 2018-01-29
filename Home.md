@@ -12,5 +12,5 @@ Initial approach: Take word embeddings learned from different subreddits and eva
 * Can word embeddings pick up on changes in language usage across shorter time scales (a month)?
 Initial approach: Take word embeddings learned from different times and evaluate where they align well and where they align poorly
 
-*Can we translate a classification model from one language to another?
+* Can we translate a classification model from one language to another?
 Initial approach: Learn a classifier (initially Naive Bayes, since it's more obvious how to artificially create one) to learn whether a comment is "controversial" or not (this is a flag that indicates many and similar numbers of upvotes and downvotes) on one language. Then use some method (such as the cross-lingual optimal transport from above) to have this model run on comments from another language.
